@@ -1,0 +1,1 @@
+import{t as e}from"./answer.CRwsm6ds.js";customElements.get(`answer-box`)||customElements.define(`answer-box`,class extends HTMLElement{connectedCallback(){e(this),this.querySelector(`[data-print-page]`)?.addEventListener(`click`,()=>print())}});
