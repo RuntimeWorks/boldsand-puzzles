@@ -1,0 +1,1 @@
+import{t as e}from"./word-search.CAokRmbT.js";customElements.define(`word-search`,class extends HTMLElement{connectedCallback(){e(this)}});
