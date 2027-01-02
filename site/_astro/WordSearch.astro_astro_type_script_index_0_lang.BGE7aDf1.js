@@ -1,1 +1,0 @@
-import{t as e}from"./word-search.ByAS3Bl7.js";customElements.define(`word-search`,class extends HTMLElement{connectedCallback(){e(this)}});
